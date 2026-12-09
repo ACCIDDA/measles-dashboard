@@ -1,11 +1,16 @@
 {
   "nc": {
-    "base_url": "https://cgbryan1.github.io/measles-nc-f/",
-    "repository_url": "https://github.com/cgbryan1/measles-nc-f",
-    "repository_id": "1459281276",
+    "base_url": "https://accidda.github.io/measles-NC/",
+    "repository_url": "https://github.com/ACCIDDA/measles-NC",
+    "repository_id": null,
     "dataset_path": "data/",
-    "source_commit_sha": "83f54c977cf8e6dd5995f36d7dc210b7f912ec61",
-    "dataset_version": "83f54c977cf8e6dd5995f36d7dc210b7f912ec61",
+    "source_commit_sha": null,
+    "dataset_version": null,
+    "data_sha256": {
+      "state.csv": "37231212e594e2625d1198313eb0b50e682add74ed0b18a9d2c1e6f817f72299",
+      "counties.csv": "f97b3dea2089de0206cac72466d38b16285c5e4de65b94c6221c239cc4edab49",
+      "schools.csv": "b9f5bf9ec35446b047f83d2b38f4550fc00257b3eb5b43c2b38a981f0afed199"
+    },
     "reporting_period": null,
     "fips": "37",
     "state_name": "North Carolina",
